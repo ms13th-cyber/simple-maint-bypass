@@ -2,8 +2,8 @@
 /**
  * Plugin Name: Simple Maint Bypass
  * Description: 軽量なメンテナンスモード切り替えと、合言葉による閲覧許可URLの発行。
- * Version: 1.0.0
- * Tested up to: 6.9.4
+ * Version: 1.0.1
+ * Tested up to: 7.0.0
  * Requires PHP: 8.3.23
  * Author: masato shibuya(Image-box Co., Ltd.)
  */
